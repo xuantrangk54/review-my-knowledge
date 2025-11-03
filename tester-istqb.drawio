@@ -1,0 +1,1037 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17" pages="6">
+  <diagram name="OverviewTesting" id="mI0OOHuevgY91tzRlmL3">
+    <mxGraphModel dx="8286" dy="4476" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-2" target="my9LtjRc-9HjR4qSjuXg-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-2" target="my9LtjRc-9HjR4qSjuXg-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-2" target="my9LtjRc-9HjR4qSjuXg-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-2" target="my9LtjRc-9HjR4qSjuXg-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-2" target="my9LtjRc-9HjR4qSjuXg-13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-2" value="Fundamentals of Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry x="70" y="450" width="260" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-3" target="my9LtjRc-9HjR4qSjuXg-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-3" target="my9LtjRc-9HjR4qSjuXg-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-3" value="ovew view" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-1080" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-5" target="my9LtjRc-9HjR4qSjuXg-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-5" target="my9LtjRc-9HjR4qSjuXg-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-5" value="Why is testing necessary?" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-220" y="-80" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-8" target="my9LtjRc-9HjR4qSjuXg-67">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850" y="-280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-8" value="Testing principles" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="560" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-10" target="my9LtjRc-9HjR4qSjuXg-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-10" target="my9LtjRc-9HjR4qSjuXg-125">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-10" target="my9LtjRc-9HjR4qSjuXg-127">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-10" value="Test activites, testware, test roles" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="600" y="910" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-132" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-13" target="my9LtjRc-9HjR4qSjuXg-130">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-13" target="my9LtjRc-9HjR4qSjuXg-131">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-13" value="Essential skills and Good practices in testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-450" y="860" width="320" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-14" value="Software testing is a set of activities to discover defects and evaluate the quality of sofware work products (test objects)." style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-1185" y="-320" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-16" target="my9LtjRc-9HjR4qSjuXg-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-16" value="misconception" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-1650" y="-60" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-20" value="only consist of excuting test, but it inclues &lt;b&gt;other activities&lt;/b&gt; and must be&lt;b&gt; aligned&lt;/b&gt; with the &lt;b&gt;Software Development Life Cycle&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="-1890" y="-370" width="250" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-22" value="focuses entirely on &lt;b&gt;verifying &lt;/b&gt;the test object, but, it involves &lt;b&gt;validation&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="-1530" y="-370" width="250" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shape=link;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-16" target="my9LtjRc-9HjR4qSjuXg-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shape=link;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-24" target="my9LtjRc-9HjR4qSjuXg-28">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1740" y="130" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-1690" y="130" />
+              <mxPoint x="-1900" y="131" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-24" value="satic testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="90" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-25" target="my9LtjRc-9HjR4qSjuXg-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-25" value="dynamic testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-1630" y="200" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-3" target="my9LtjRc-9HjR4qSjuXg-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-3" target="my9LtjRc-9HjR4qSjuXg-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-28" value="review + static analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="-2010" y="80" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-30" value="test techniques + test approaches =&amp;gt; test case" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="-2010" y="190" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-34" value="testing = technical activity + planned + managed + estimated + monitored + controlled" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="300" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-3" target="my9LtjRc-9HjR4qSjuXg-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-36" target="my9LtjRc-9HjR4qSjuXg-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-36" value="What is testing?" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-660" y="390" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-38" target="my9LtjRc-9HjR4qSjuXg-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-38" value="test objective" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-1420" y="690" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-36" target="my9LtjRc-9HjR4qSjuXg-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-40" value="evaluationg work products such ad requirements, user storis, designs, code. find defacted, causing. ensuring required coverage of a test object. reducing the risk level. .." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="-1870" y="670" width="270" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-42" value="testing and debuging" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-1410" y="820" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-43" value="static testing =&amp;gt; directly find defect&lt;div&gt;dynamic testing =&amp;gt; triggers a failure. use debuging to fix =&amp;gt; regression to recheck dependence&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="-1866" y="807" width="270" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.433;entryDx=0;entryDy=0;shape=link;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-42" target="my9LtjRc-9HjR4qSjuXg-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-36" target="my9LtjRc-9HjR4qSjuXg-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-47" value="Testing&#39;s Contribution to success" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-440" y="-290" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-49" target="my9LtjRc-9HjR4qSjuXg-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-49" value="Testing and Quality Assurance" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-210" y="-290" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-51" value="&lt;b&gt;Tester&lt;/b&gt;: p&lt;b&gt;roduct-oriented&lt;/b&gt;, focuses on activities supporting the achievement of appropriate &lt;b&gt;levels of quality.&lt;/b&gt;&lt;div&gt;&lt;b&gt;QA&lt;/b&gt;. is a process-oriented&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="-230" y="-580" width="250" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-53" target="my9LtjRc-9HjR4qSjuXg-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-53" value="Errors, Defects, Failures, and Root&amp;nbsp; Causes" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="90" y="-330" width="270" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-5" target="my9LtjRc-9HjR4qSjuXg-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-55" value="&lt;b&gt;people make erros (mistakes)&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;errors produce defect (faults, bugs) =&amp;gt; failures&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="100" y="-580" width="250" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-67" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="-580" width="550" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-58" value="&lt;b&gt;shows the presence, not the absence of defects&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-67">
+          <mxGeometry x="45" y="20" width="440" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-59" value="&lt;b&gt;exxhaustive testing is impossible&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-67">
+          <mxGeometry x="45" y="90" width="440" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-60" value="&lt;b&gt;early testing saves time and money&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-67">
+          <mxGeometry x="45" y="160" width="440" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-61" value="&lt;b&gt;defects cluster together&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-67">
+          <mxGeometry x="45" y="230" width="440" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-62" value="&lt;b&gt;tests wear out&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-67">
+          <mxGeometry x="45" y="300" width="440" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-63" value="&lt;b&gt;testing is context dependent&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-67">
+          <mxGeometry x="45" y="370" width="440" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-64" value="&lt;b&gt;absence-of-defects fallacy&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-67">
+          <mxGeometry x="45" y="435" width="440" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-69" target="my9LtjRc-9HjR4qSjuXg-85">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-69" value="Test activites and Tasks" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="370" y="1360" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-85" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="1560" width="490" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-71" value="Test Planing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-85">
+          <mxGeometry x="20" y="10" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-72" value="Test monitoring and Test control" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-85">
+          <mxGeometry x="180" y="10" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-74" value="Test analysis&lt;div&gt;what to test?&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-85">
+          <mxGeometry x="340" y="10" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-76" value="Test design&lt;div&gt;how to test?&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-85">
+          <mxGeometry x="340" y="90" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-78" value="Test implementation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-85">
+          <mxGeometry x="170" y="90" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-80" value="Test excution" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-85">
+          <mxGeometry x="20" y="90" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-83" value="Test completion" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="my9LtjRc-9HjR4qSjuXg-85">
+          <mxGeometry x="20" y="160" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-90" value="Test process in Context" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="690" y="1360" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-10" target="my9LtjRc-9HjR4qSjuXg-93">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-93" target="my9LtjRc-9HjR4qSjuXg-95">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-93" target="my9LtjRc-9HjR4qSjuXg-97">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-93" value="Testware" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="807" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" target="my9LtjRc-9HjR4qSjuXg-90">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="960" as="sourcePoint" />
+            <mxPoint x="1350" y="857" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-95" value="&lt;b&gt;output workproducts from the test activites&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="540" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-97" target="my9LtjRc-9HjR4qSjuXg-103">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-97" value="Test plaing work products" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1890" y="640" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-99" target="my9LtjRc-9HjR4qSjuXg-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-99" value="Test monitoring and test control work product" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1880" y="770" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-93" target="my9LtjRc-9HjR4qSjuXg-99">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-101" value="&lt;b&gt;test plan (objective, test chedule, rish register, exit criteria)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="2240" y="765" width="490" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-103" value="&lt;b&gt;test plan (objective, test chedule, rish register, exit criteria)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="2240" y="635" width="490" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-105" value="Test analysis work product" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1880" y="880" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-106" value="&lt;b&gt;(prioritized) test condition (... acceptance criteria), defect report&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="2240" y="875" width="490" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shape=link;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-105" target="my9LtjRc-9HjR4qSjuXg-106">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2110" y="980" as="sourcePoint" />
+            <mxPoint x="2250" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-93" target="my9LtjRc-9HjR4qSjuXg-105">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-112" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-109" target="my9LtjRc-9HjR4qSjuXg-111">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-109" value="Test design work product" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1880" y="990" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-110" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" target="my9LtjRc-9HjR4qSjuXg-109">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1520" y="857" as="sourcePoint" />
+            <mxPoint x="1900" y="1110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-111" value="&lt;b&gt;(prioritized) test case, test charters, coverage items, test data requirement, test enviroment requirements&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="2240" y="986" width="490" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-124" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-113" target="my9LtjRc-9HjR4qSjuXg-119">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-113" value="Test implement work products" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1890" y="1130" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-123" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-114" target="my9LtjRc-9HjR4qSjuXg-120">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-114" value="Test excution work products" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1880" y="1240" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-122" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="my9LtjRc-9HjR4qSjuXg-115" target="my9LtjRc-9HjR4qSjuXg-121">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-115" value="Test completion work products" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1870" y="1370" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" target="my9LtjRc-9HjR4qSjuXg-113">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1520" y="857" as="sourcePoint" />
+            <mxPoint x="1900" y="1110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" target="my9LtjRc-9HjR4qSjuXg-115">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1520" y="857" as="sourcePoint" />
+            <mxPoint x="1900" y="1110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-119" value="&lt;b&gt;test procedure, manual and automated test scripts, test suites, test data, test excution schedule, test enviroment items&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="2240" y="1125" width="490" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-120" value="&lt;b&gt;test logs, defect reports&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="2240" y="1250" width="490" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-121" value="&lt;b&gt;test completion report,documented lessons learned&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="2240" y="1375" width="490" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-125" value="Traceility between the TestBasics and TestWare" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="1030" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-127" value="Roles in Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="1360" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-130" value="Whole team aproach" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-620" y="1360" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="my9LtjRc-9HjR4qSjuXg-131" value="Independence of Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-360" y="1360" width="210" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="-SgBCaqegGrwYgBDSSjj" name="Testing&amp;SDLC">
+    <mxGraphModel dx="7330" dy="3913" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-1" value="Testing and SDLC" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=20;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="260" y="610" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-2" target="wa42mMf8nfX1YNhZ40K1-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-2" target="wa42mMf8nfX1YNhZ40K1-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-2" value="Testing throughout the SDLC" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontSize=18;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-500" y="110" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.523;entryY=0.967;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-1" target="wa42mMf8nfX1YNhZ40K1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-4" target="topzsBUbLrDYfWX981oC-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-4" target="topzsBUbLrDYfWX981oC-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-4" value="Test levels &amp;amp; Test types" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontSize=18;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="620" y="90" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-5" target="topzsBUbLrDYfWX981oC-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-5" target="topzsBUbLrDYfWX981oC-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-5" value="Maintenance Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontSize=18;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-550" y="1020" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-1" target="wa42mMf8nfX1YNhZ40K1-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-1" target="wa42mMf8nfX1YNhZ40K1-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-8" value="SOme models: sequential development models (e.g water model, V-model), iterative development model (spiral model, prototyping).., incremental development models (e.g Unified Process)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="-760" y="330" width="390" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-10" target="wa42mMf8nfX1YNhZ40K1-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-10" value="Impact of SDLC on Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-1210" y="80" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-11" target="wa42mMf8nfX1YNhZ40K1-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-11" value="SDLC and Good Testing Practies" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-1110" y="300" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-2" target="wa42mMf8nfX1YNhZ40K1-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-14" value="The choice of the SDLC impacts on the:&amp;nbsp;&lt;div&gt;- Scope and timing of test activites (test levels and test types)&lt;/div&gt;&lt;div&gt;- Level of detail of test documentation&lt;/div&gt;&lt;div&gt;- Choice of test techniques and test approach&lt;/div&gt;&lt;div&gt;- Extent of test automation&lt;/div&gt;&lt;div&gt;- Role and responsibilities of a tester&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-1630" y="90" width="390" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-16" value="Good ptesting practices, independent of the chosen SDLC model:&lt;div&gt;- for every software development activity, there is a corresponding test activity&lt;/div&gt;&lt;div&gt;- different test levels have specifiec and different test objectives&lt;/div&gt;&lt;div&gt;- test analysis and design for&amp;nbsp; a given test level begins during corresponding developement phase of the SDLC =&amp;gt; correct principle of early testing&lt;/div&gt;&lt;div&gt;-&amp;nbsp; tester need review work products as soon as drafts of these work products are avaiables.&amp;nbsp;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-1610" y="280" width="390" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-18" target="wa42mMf8nfX1YNhZ40K1-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-18" value="Testing as a Driver of Software Development" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-1440" y="-190" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-2" target="wa42mMf8nfX1YNhZ40K1-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-20" value="DevOps and Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-1400" y="-400" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shape=link;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-21" target="wa42mMf8nfX1YNhZ40K1-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-21" target="wa42mMf8nfX1YNhZ40K1-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-21" target="wa42mMf8nfX1YNhZ40K1-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-21" value="Shift left" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-770" y="-440" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-22" target="wa42mMf8nfX1YNhZ40K1-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-22" value="Retrospectives and Process Improvement" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-20" y="-250" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-2" target="wa42mMf8nfX1YNhZ40K1-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=1;entryY=0.417;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="wa42mMf8nfX1YNhZ40K1-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-490" y="180" as="sourcePoint" />
+            <mxPoint x="-690" y="-310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-2" target="wa42mMf8nfX1YNhZ40K1-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-27" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="-1990" y="-235" width="350" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-29" value="TDD" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="wa42mMf8nfX1YNhZ40K1-27">
+          <mxGeometry x="20" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-30" value="ATDD" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="wa42mMf8nfX1YNhZ40K1-27">
+          <mxGeometry x="150" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-32" value="BDD" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="wa42mMf8nfX1YNhZ40K1-27">
+          <mxGeometry x="20" y="115" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-35" value="- fast feedback on the code quality&lt;div&gt;- promotes shift left tin testing&amp;nbsp;&lt;/div&gt;&lt;div&gt;- visibility on non-functional quality characteristics increases&lt;/div&gt;&lt;div&gt;- reduces the need for repetitive manual testing&lt;/div&gt;&lt;div&gt;- risk of regession is minimized&lt;/div&gt;&lt;div&gt;chanllenges: resource, build, maintain CI CD system&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-1423" y="-590" width="390" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.444;entryY=1.03;entryDx=0;entryDy=0;shape=link;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryPerimeter=0;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-20" target="wa42mMf8nfX1YNhZ40K1-35">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1430" y="-120" as="sourcePoint" />
+            <mxPoint x="-1630" y="-120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-37" value="an approach where testing is performed earlier in the SDLC.&lt;div&gt;Shift left basically suggests that testing should be done earlier (not waiting for code to be implemented or for compoments to be integrated)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-450" y="-300" width="320" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-39" value="reviewing the specification" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-1110" y="-1010" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-41" value="writing test cases before the code is writen and have the code run" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-790" y="-1010" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-42" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.463;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-21" target="wa42mMf8nfX1YNhZ40K1-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-43" value="use CI, CD to have fast feedback" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-470" y="-1020" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-44" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-21" target="wa42mMf8nfX1YNhZ40K1-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-45" value="completing static analysis of source code prior to dynamic testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-960" y="-810" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.523;entryY=1.025;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-21" target="wa42mMf8nfX1YNhZ40K1-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-47" value="performing nonfunctional testing starting at the compoment test level, where possible" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-340" y="-790" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wa42mMf8nfX1YNhZ40K1-50" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Comic Sans MS&amp;quot;; font-size: 14px; font-weight: 700;&quot;&gt;what was successful, and shout be reained?&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Comic Sans MS&amp;quot;; font-size: 14px; font-weight: 700;&quot;&gt;what was not successful and could be imporoved?&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font color=&quot;#000000&quot; face=&quot;Comic Sans MS&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;How to incorporate the improvements and retain the successes in the future?&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-30" y="-620" width="320" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="topzsBUbLrDYfWX981oC-2" target="topzsBUbLrDYfWX981oC-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-2" value="Test levels" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="730" y="-470" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="topzsBUbLrDYfWX981oC-3" target="topzsBUbLrDYfWX981oC-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1740" y="-170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-3" value="Test types" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="-40" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-4" value="Compoment testing =&amp;gt; Component t integration testing =&amp;gt; System testing =&amp;gt; System integration testing =&amp;gt; UTA&lt;div&gt;Each distinguished by:&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Test object&lt;/div&gt;&lt;div&gt;- Test objectives&lt;/div&gt;&lt;div&gt;- Test basics&lt;/div&gt;&lt;div&gt;- Defects and failures&lt;/div&gt;&lt;div&gt;- Approach and responsibilites&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="705" y="-930" width="350" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="wa42mMf8nfX1YNhZ40K1-4" target="topzsBUbLrDYfWX981oC-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-8" value="Funcational testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="-480" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shape=link;" edge="1" parent="1" source="topzsBUbLrDYfWX981oC-9" target="topzsBUbLrDYfWX981oC-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-9" value="Non-functional testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1830" y="-200" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-10" value="Black-box testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="60" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-11" value="White-box testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontSize=14;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="290" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-12" value="Confirmation Testing and Regresion Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="470" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="topzsBUbLrDYfWX981oC-3" target="topzsBUbLrDYfWX981oC-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1770" y="-170" as="targetPoint" />
+            <mxPoint x="1450" y="30" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="topzsBUbLrDYfWX981oC-3" target="topzsBUbLrDYfWX981oC-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1770" y="-20" as="targetPoint" />
+            <mxPoint x="1460" y="40" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="topzsBUbLrDYfWX981oC-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1770" y="110" as="targetPoint" />
+            <mxPoint x="1450" y="20" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-29" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="2440" y="-260" width="610" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-30" value="Performance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="topzsBUbLrDYfWX981oC-29">
+          <mxGeometry x="40" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-31" value="Security" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="topzsBUbLrDYfWX981oC-29">
+          <mxGeometry x="170" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-32" value="Reliablity" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="topzsBUbLrDYfWX981oC-29">
+          <mxGeometry x="300" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-33" value="Maintainablility" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="topzsBUbLrDYfWX981oC-29">
+          <mxGeometry x="440" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-34" value="Portablility" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="topzsBUbLrDYfWX981oC-29">
+          <mxGeometry x="40" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-35" value="Safety" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="topzsBUbLrDYfWX981oC-29">
+          <mxGeometry x="170" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-40" value="Usablility" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="topzsBUbLrDYfWX981oC-29">
+          <mxGeometry x="310" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-52" value="Scope of maintenance testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-1240" y="900" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="topzsBUbLrDYfWX981oC-53" value="Triggers for maintemance and maintenence testing classify" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-1210" y="1140" width="300" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="CeIN6AQQhCLa9noiUi1-" name="StaticTesting">
+    <mxGraphModel dx="2537" dy="2093" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-1" target="xS5TyHZpnp5mTvxLZUpa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-1" target="xS5TyHZpnp5mTvxLZUpa-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-1" value="Satic testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontSize=20;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="90" y="580" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-2" value="Basics" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontSize=18;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="330" y="230" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-3" value="Work products examinable by static testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="-80" y="-230" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-2" target="xS5TyHZpnp5mTvxLZUpa-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-6" value="Value of Static testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="550" y="-380" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-2" target="xS5TyHZpnp5mTvxLZUpa-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-8" value="differences between Static Testing and DYnamic Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="820" y="-30" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-2" target="xS5TyHZpnp5mTvxLZUpa-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-11" value="Feedback and Review Process" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontSize=18;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="420" y="980" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-12" value="Benefits of Early and Frequent Stakeholder Feedback" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="320" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-13" value="Review Process Activities" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="640" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-14" value="Roles and Responsibilities in Reviews" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="860" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-15" value="Review Types" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="1100" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-16" value="Success Factors for Review" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=16;fontFamily=Comic Sans MS;" vertex="1" parent="1">
+          <mxGeometry x="860" y="1330" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.024;entryY=0.588;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-11" target="xS5TyHZpnp5mTvxLZUpa-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-11" target="xS5TyHZpnp5mTvxLZUpa-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-11" target="xS5TyHZpnp5mTvxLZUpa-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-11" target="xS5TyHZpnp5mTvxLZUpa-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xS5TyHZpnp5mTvxLZUpa-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="xS5TyHZpnp5mTvxLZUpa-11" target="xS5TyHZpnp5mTvxLZUpa-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uM0RHAn2T_eMk6BCOBy7-1" value="Typical defects that are easier and cheaper to find through static testing:&lt;div&gt;- Defect in requirements (inconsistencies, ambiguites, contrdictions,omissions, inaccuracies, duplications)&lt;/div&gt;&lt;div&gt;- Design defcts (inefficient database structures, poor modularization)&lt;/div&gt;&lt;div&gt;- Certain types of coding defects (undified values, undeclared variables, unreachable or duplicated code, excessive code complexity)&lt;/div&gt;&lt;div&gt;- Devivations from standards (lack of adherence to&amp;nbsp; nameing conventions in coding standards)&lt;/div&gt;&lt;div&gt;- Incorrect interface specifications (mismatched number, type or order of parameters)&lt;/div&gt;&lt;div&gt;- Specific typeos of security vulnerabilitites (buffer overflows)&lt;/div&gt;&lt;div&gt;- Gaps or inaccuracies in test basis coverage (missing tests for an acceptance criterion)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="-75" width="410" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="uM0RHAn2T_eMk6BCOBy7-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.004;entryY=0.439;entryDx=0;entryDy=0;entryPerimeter=0;shape=link;" edge="1" parent="1" source="uM0RHAn2T_eMk6BCOBy7-1" target="xS5TyHZpnp5mTvxLZUpa-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="q3xCacJQwhy-2D11aI9L" name="TestAnalysisAndDesign">
+    <mxGraphModel dx="5285" dy="3210" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="kLRDcrGai4HBL5JPrKRZ-1" target="u_0-SvpQVAyvGbr2rSZL-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="kLRDcrGai4HBL5JPrKRZ-1" target="u_0-SvpQVAyvGbr2rSZL-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kLRDcrGai4HBL5JPrKRZ-1" value="Test analysis and Design" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=20;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-70" y="540" width="370" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-1" value="Overview" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffd966;" vertex="1" parent="1">
+          <mxGeometry x="-660" y="330" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=1;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-3" target="u_0-SvpQVAyvGbr2rSZL-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-3" value="BlaxBox Test Techniques&lt;div&gt;( specification based technique)&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffd966;" vertex="1" parent="1">
+          <mxGeometry x="640" y="250" width="490" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-5" value="While-Box Test techniques&lt;div&gt;(structure based techniques)&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffd966;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="560" width="350" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-7" target="ut-1oVl1VFVv5fYvZuIq-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-7" target="ut-1oVl1VFVv5fYvZuIq-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-7" target="ut-1oVl1VFVv5fYvZuIq-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-7" value="Experience-based test techniques" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffd966;" vertex="1" parent="1">
+          <mxGeometry x="-1140" y="-380" width="370" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-9" target="ut-1oVl1VFVv5fYvZuIq-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-9" target="ut-1oVl1VFVv5fYvZuIq-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-9" value="Collaboration-based Test Approaches" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffd966;" vertex="1" parent="1">
+          <mxGeometry y="1180" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="kLRDcrGai4HBL5JPrKRZ-1" target="u_0-SvpQVAyvGbr2rSZL-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="510" as="sourcePoint" />
+            <mxPoint x="-360" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="kLRDcrGai4HBL5JPrKRZ-1" target="u_0-SvpQVAyvGbr2rSZL-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="420" as="sourcePoint" />
+            <mxPoint x="950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="kLRDcrGai4HBL5JPrKRZ-1" target="u_0-SvpQVAyvGbr2rSZL-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="430" as="sourcePoint" />
+            <mxPoint x="1330" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-16" target="ut-1oVl1VFVv5fYvZuIq-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-16" value="Equivalence partitioning" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e6d0de;strokeColor=#996185;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#d5739d;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="-210" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=1;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-3" target="u_0-SvpQVAyvGbr2rSZL-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="380" as="sourcePoint" />
+            <mxPoint x="1670" y="-45" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shape=link;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-20" target="ut-1oVl1VFVv5fYvZuIq-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-20" value="Boundary Value Analysis" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e6d0de;strokeColor=#996185;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#d5739d;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="-80" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-5" target="ut-1oVl1VFVv5fYvZuIq-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-21" value="Decision Table Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e6d0de;strokeColor=#996185;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#d5739d;" vertex="1" parent="1">
+          <mxGeometry x="1710" y="110" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=1;" edge="1" parent="1" target="u_0-SvpQVAyvGbr2rSZL-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="380" as="sourcePoint" />
+            <mxPoint x="1710" y="-5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-23" value="State Transition Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#e6d0de;strokeColor=#996185;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#d5739d;" vertex="1" parent="1">
+          <mxGeometry x="1730" y="270" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="u_0-SvpQVAyvGbr2rSZL-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=1;" edge="1" parent="1" target="u_0-SvpQVAyvGbr2rSZL-23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1150" y="390" as="sourcePoint" />
+            <mxPoint x="1720" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-1" value="valid partition&lt;div&gt;invalid partition&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1275" y="-680" width="410" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-3" value="can only be used for orderd partitions&lt;div&gt;BVA: 2-value , 3-value BVA&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1710" y="-480" width="410" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-5" value="Statement testting and Statement coverage" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="2600" y="240" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-7" value="Branch testing and Brach coverage" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="2600" y="400" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-5" target="ut-1oVl1VFVv5fYvZuIq-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-9" value="The Value of White-box Testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="2600" y="560" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" target="ut-1oVl1VFVv5fYvZuIq-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2200" y="665" as="sourcePoint" />
+            <mxPoint x="2610" y="525" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-11" value="Error guessing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="-1660" y="-760" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-12" value="Exploratory testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="-1170" y="-760" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-13" value="Checklist-based testing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="-660" y="-760" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-17" value="Collaborative User Story Writing" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="-460" y="1560" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-19" value="Acceptance Criteria" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1560" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-21" value="Acceptance Test-driven Development (ATDD)" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffcd28;strokeColor=#d79b00;fontSize=18;fontFamily=Comic Sans MS;gradientColor=#ffa500;" vertex="1" parent="1">
+          <mxGeometry x="510" y="1560" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ut-1oVl1VFVv5fYvZuIq-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.483;entryY=-0.028;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="u_0-SvpQVAyvGbr2rSZL-9" target="ut-1oVl1VFVv5fYvZuIq-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="1310" as="sourcePoint" />
+            <mxPoint x="215" y="1570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="kilnhmn3QRqR7hRotMSi" name="MângingTheTestActivities">
+    <mxGraphModel dx="4143" dy="2038" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-1" target="vqBwiFXNpZCQh3E7r4k2-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-1" value="Managing the Test Activites" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=20;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-300" y="770" width="340" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-2" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;keywords&lt;/h1&gt;&lt;div&gt;defect management, defect report, entry criteria, exit criteria, product risk, project risk, risk, risk analysis, risk assessment, risk control, risk identification, risk level, risk management, risk mitigation, risk monitoring, risk-based testing, test aprach, test completion report, test control, test monitoring, test planning, test progress report, test pyramind, test strategy, testing quadrants.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1360" y="-960" width="250" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-4" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Test planing&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-410" y="-60" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-6" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Risk management&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="475" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-1" target="vqBwiFXNpZCQh3E7r4k2-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-8" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Test Monitoring, Test Control, Test Completion&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="240" y="1490" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0.007;entryY=0.45;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-1" target="vqBwiFXNpZCQh3E7r4k2-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-10" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Configuration Management&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-1040" y="1560" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-1" target="vqBwiFXNpZCQh3E7r4k2-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="880" as="sourcePoint" />
+            <mxPoint x="232" y="1218" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-12" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Defect Management&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-1260" y="475" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-1" target="vqBwiFXNpZCQh3E7r4k2-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-120" y="780" as="sourcePoint" />
+            <mxPoint x="-510" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6wMF0LbQlYs1ceFBvjw3-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shape=link;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-14" target="6wMF0LbQlYs1ceFBvjw3-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-14" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Purpose and Content&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-1340" y="-550" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-4" target="vqBwiFXNpZCQh3E7r4k2-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-120" y="780" as="sourcePoint" />
+            <mxPoint x="-255" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-16" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Tester&#39;s Contribution to Iteration and Release Plaing&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-890" y="-890" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-4" target="vqBwiFXNpZCQh3E7r4k2-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-255" y="-50" as="sourcePoint" />
+            <mxPoint x="-915" y="-500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-18" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Entry Criteria and Exit Criteria&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-400" y="-990" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="vqBwiFXNpZCQh3E7r4k2-18">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-260" y="-60" as="sourcePoint" />
+            <mxPoint x="-445" y="-520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-21" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Estimation Techniques&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="70" y="-1040" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-4" target="vqBwiFXNpZCQh3E7r4k2-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-250" y="-50" as="sourcePoint" />
+            <mxPoint x="135" y="-600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-23" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Test case prioritization&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="600" y="-1000" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-4" target="vqBwiFXNpZCQh3E7r4k2-23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-110" y="25" as="sourcePoint" />
+            <mxPoint x="600" y="-465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-25" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Test pyramid&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="790" y="-760" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-4" target="vqBwiFXNpZCQh3E7r4k2-25">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-110" y="25" as="sourcePoint" />
+            <mxPoint x="660" y="-295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-27" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Testing&amp;nbsp; Quadrants&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="970" y="-490" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-4" target="vqBwiFXNpZCQh3E7r4k2-27">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-110" y="25" as="sourcePoint" />
+            <mxPoint x="800" y="-675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-29" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Redis Definition and Risk Attributes&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="2100" y="-210" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-30" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Project Risks and Product Risks&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="2210" y="130" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-6" target="vqBwiFXNpZCQh3E7r4k2-29">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-110" y="25" as="sourcePoint" />
+            <mxPoint x="1630" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-6" target="vqBwiFXNpZCQh3E7r4k2-30">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1195" y="485" as="sourcePoint" />
+            <mxPoint x="2110" y="-125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-33" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Product Risk Analysis&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="2220" y="400" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-6" target="vqBwiFXNpZCQh3E7r4k2-33">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1298" y="507" as="sourcePoint" />
+            <mxPoint x="2220" y="215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-35" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Product Risk Control&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="2270" y="660" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1340" y="560" as="sourcePoint" />
+            <mxPoint x="2260" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-37" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Metrics used in Testing&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="-50" y="1880" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-8" target="vqBwiFXNpZCQh3E7r4k2-37">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="880" as="sourcePoint" />
+            <mxPoint x="252" y="1568" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-40" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Purpose, Content, Audience of Test Report&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1880" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-41" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-8" target="vqBwiFXNpZCQh3E7r4k2-40">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="1650" as="sourcePoint" />
+            <mxPoint x="105" y="1890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-42" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Communicating the Status of Testing&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=19;fontFamily=Comic Sans MS;gradientColor=#ea6b66;" vertex="1" parent="1">
+          <mxGeometry x="640" y="1860" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqBwiFXNpZCQh3E7r4k2-43" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;strokeWidth=6;endSize=6;targetPerimeterSpacing=0;startSize=31;sourcePerimeterSpacing=0;shadow=0;flowAnimation=0;entryX=0.459;entryY=-0.016;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" edge="1" parent="1" source="vqBwiFXNpZCQh3E7r4k2-8" target="vqBwiFXNpZCQh3E7r4k2-42">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="1650" as="sourcePoint" />
+            <mxPoint x="435" y="1890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6wMF0LbQlYs1ceFBvjw3-1" value="&lt;b&gt;typical content of a test plan includes:&lt;/b&gt;&lt;div&gt;&lt;b&gt;- Context of testing (test scope, test objective, test basis)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;- Assumptions and constraint of the test project&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;- Stakeholders (roles, responsibilitites, relevance to testing, hiring, and training needs)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;- Communication (forms, and frequency of communication, documentation templates)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;- Risk register (product risks, project risks)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;- Test approach (test levels, test types, test techniques, test deliverables, entry&amp;nbsp; criteriia and exit creiteria, independence of testing, metrics to be collectd, test data requirements, test envairments, deviations, form the test policy and test strategy)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;- Budget and schedule&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-2180" y="-595" width="600" height="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="VfrdBx31zjIhACY7cbVt" name="TestTools">
+    <mxGraphModel dx="1434" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
